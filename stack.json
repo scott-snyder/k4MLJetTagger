@@ -1,23 +1,23 @@
 {
   "version": 5,
-  "prev": "f24c6ff9c347e94d803f3c09338e09aaaf73fc82",
-  "head": "d36d19b0c990781aeaaa749aed55eeffe4308a25",
-  "applied": [
+  "prev": "4016a23befb494bc93fa5e18a95c041a9838c68b",
+  "head": "f5ad686228ab2d37eed450c781a934b96dac182a",
+  "applied": [],
+  "unapplied": [
     "depr",
     "clangwarn",
     "cmakewarn"
   ],
-  "unapplied": [],
   "hidden": [],
   "patches": {
+    "depr": {
+      "oid": "572ca200426319685d8809ded89fae479e591cb8"
+    },
     "clangwarn": {
       "oid": "f29fc75ba59aa6d810affdb09cdc8a4d32d19911"
     },
     "cmakewarn": {
       "oid": "d36d19b0c990781aeaaa749aed55eeffe4308a25"
-    },
-    "depr": {
-      "oid": "572ca200426319685d8809ded89fae479e591cb8"
     }
   }
 }
